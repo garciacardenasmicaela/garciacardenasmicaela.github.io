@@ -5,6 +5,10 @@
   margin-top: 8px;
 }
 
-@media (max-width: 860px) {
+@media (max-width: 1000px) {
+  .catalogo { grid-template-columns: repeat(2, 1fr); }
+}
+
+@media (max-width: 640px) {
   .catalogo { grid-template-columns: 1fr; }
 }

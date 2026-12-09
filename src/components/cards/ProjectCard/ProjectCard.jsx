@@ -1,36 +1,40 @@
 import GemIcon from '../../ui/GemIcon/GemIcon';
 import './ProjectCard.css';
 
-/** Tarjeta de proyecto estilo catálogo. Recibe un objeto de data/projects.js */
-export default function ProjectCard({ titulo, descripcion, etiqueta, color, stack, link, imagen }) {
+const MAX_TECNOLOGIAS = 4;
+
+/** Card de proyecto: portada con captura, resumen y stack. Al tocarla abre el detalle. */
+export default function ProjectCard({ proyecto, onAbrir }) {
+  const { titulo, resumen, etiqueta, color, stack, imagenes } = proyecto;
+  const portada = imagenes[0];
+  const extras = stack.length - MAX_TECNOLOGIAS;
+
   return (
     <article className={`tarjeta vidrio tinte-${color}`}>
-      <div className={`tarjeta__portada tinte-${color}`}>
+      <button type="button" className="tarjeta__portada" onClick={onAbrir} aria-label={`Ver detalles de ${titulo}`}>
         {etiqueta && <span className="tarjeta__etiqueta">{etiqueta}</span>}
-        {imagen ? (
-          <img className="tarjeta__imagen" src={imagen} alt={`Captura de ${titulo}`} loading="lazy" />
+        {portada ? (
+          <img className="tarjeta__imagen" src={portada.src} alt={portada.alt} loading="lazy" />
         ) : (
           <GemIcon size={64} />
         )}
-      </div>
+        {imagenes.length > 1 && <span className="tarjeta__contador">{imagenes.length} capturas</span>}
+      </button>
 
       <div className="tarjeta__cuerpo">
         <h3>{titulo}</h3>
-        <p>{descripcion}</p>
+        <p>{resumen}</p>
         <ul className="tarjeta__stack">
-          {stack.map((tec) => (
+          {stack.slice(0, MAX_TECNOLOGIAS).map((tec) => (
             <li key={tec}>{tec}</li>
           ))}
+          {extras > 0 && <li>+{extras}</li>}
         </ul>
       </div>
 
-      {link ? (
-        <a className="tarjeta__accion" href={link.url} target="_blank" rel="noopener noreferrer">
-          {link.texto} →
-        </a>
-      ) : (
-        <span className="tarjeta__accion tarjeta__accion--pronto">Próximamente</span>
-      )}
+      <button type="button" className="tarjeta__accion" onClick={onAbrir}>
+        Ver detalles →
+      </button>
     </article>
   );
 }

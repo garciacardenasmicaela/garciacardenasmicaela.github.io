@@ -21,6 +21,15 @@ export default function About() {
       </div>
 
       <p className="ficha__texto">{profile.sobreMi}</p>
+
+      <div className="ficha__formacion">
+        <span className="ficha__formacion-icono" aria-hidden="true">🎓</span>
+        <div>
+          <strong>{profile.formacion.titulo}</strong>
+          <span>{profile.formacion.institucion}</span>
+          <span className="ficha__formacion-estado">✓ {profile.formacion.estado}</span>
+        </div>
+      </div>
       <p className="ficha__objetivo">
         <strong>Objetivo</strong>
         {profile.aspiracion}

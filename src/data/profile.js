@@ -7,7 +7,12 @@ export const profile = {
   carrera: 'Desarrolladora web & mobile · Tucumán, Argentina',
   insignia: 'Disponible para nuevos proyectos',
   sobreMi:
-    'Trabajé 4 años en Move Me (Stuttgart) a cargo del frontend y el backend, integrando datos de relojes y apps de salud. Estudio la Tecnicatura en Programación en la UTN-FRT.',
+    'Trabajé 4 años en Move Me (Stuttgart) a cargo del frontend y el backend, integrando datos de relojes y apps de salud. Hoy desarrollo sistemas a medida para comercios y organismos de Tucumán.',
+  formacion: {
+    titulo: 'Tecnicatura en Programación',
+    institucion: 'UTN · Facultad Regional Tucumán',
+    estado: 'Plan de estudios completo · todas las materias aprobadas',
+  },
   aspiracion: 'Sumarme a un equipo donde crear productos que la gente use todos los días.',
   rasgos: [
     { texto: 'Autónoma', color: 'rosa' },

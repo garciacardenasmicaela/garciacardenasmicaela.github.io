@@ -57,3 +57,29 @@
   text-transform: uppercase;
   color: var(--aurora-violeta);
 }
+
+.ficha__formacion {
+  display: flex;
+  gap: 14px;
+  align-items: flex-start;
+  margin-top: 18px;
+  padding: 14px 16px;
+  border-radius: var(--radio-medio);
+  border: 1px solid var(--vidrio-borde);
+  background: rgba(255, 255, 255, 0.04);
+}
+
+.ficha__formacion-icono { font-size: 1.4rem; line-height: 1; }
+
+.ficha__formacion div {
+  display: grid;
+  gap: 2px;
+}
+
+.ficha__formacion span { font-size: 0.9rem; color: var(--texto-suave); }
+
+.ficha__formacion-estado {
+  margin-top: 4px;
+  color: var(--aurora-turquesa) !important;
+  font-weight: 500;
+}
