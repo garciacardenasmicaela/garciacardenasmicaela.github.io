@@ -75,7 +75,10 @@ export const projects = [
     ],
     stack: ['Angular 20', 'Angular Material', 'Supabase', 'PostgreSQL'],
     links: [{ texto: 'Ver código', url: 'https://github.com/garciacardenasmicaela/casarecce-web' }],
-    imagenes: [],
+    imagenes: [
+      { src: '/proyectos/casarecce-web/1-catalogo.webp', alt: 'Catálogo con fotos, porciones y stock del día' },
+      { src: '/proyectos/casarecce-web/2-pedido.webp', alt: 'Pedido armado listo para enviar por WhatsApp' },
+    ],
   },
   {
     id: 'sistema-ledesma',
