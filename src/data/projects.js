@@ -99,7 +99,11 @@ export const projects = [
     ],
     stack: ['Angular 20', 'Angular Material', 'NestJS', 'TypeORM', 'MySQL', 'JWT'],
     links: [{ texto: 'Ver código', url: 'https://github.com/garciacardenasmicaela/sistema-ledesma' }],
-    imagenes: [],
+    imagenes: [
+      { src: '/proyectos/sistema-ledesma/1-inicio.webp', alt: 'Panel de administración con indicadores y pagos pendientes' },
+      { src: '/proyectos/sistema-ledesma/2-calendario.webp', alt: 'Calendario semanal de actividades por espacio' },
+      { src: '/proyectos/sistema-ledesma/3-ingreso.webp', alt: 'Ingreso por perfil: usuario, profesor o administración' },
+    ],
   },
   {
     id: 'desafio-sharks',
